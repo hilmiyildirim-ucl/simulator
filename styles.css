@@ -1,0 +1,4 @@
+body { font-family: system-ui, sans-serif; margin: 20px; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 16px; }
+table th, table td { border: 1px solid #ddd; padding: 6px 8px; }
+#controls { display:flex; gap:8px; align-items:center; margin-bottom:12px; flex-wrap:wrap; }

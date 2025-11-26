@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>UCL Simulator</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>UCL Simulator</h1>
+  <div id="controls">
+    <label>Season: <input id="season" type="number" value="2024" /></label>
+    <button id="load">Load Fixtures</button>
+    <button id="simulate">Simulate (apply overrides)</button>
+    <label>Initial rating: <input id="initRating" type="number" value="1500" /></label>
+    <label>K factor: <input id="kFactor" type="number" value="20" /></label>
+    <label>Home adv: <input id="homeAdv" type="number" value="50" /></label>
+  </div>
+
+  <div id="content">
+    <div id="fixtures">
+      <h2>Fixtures</h2>
+      <table id="fixturesTable">
+        <thead><tr><th>ID</th><th>Date</th><th>Home</th><th>Away</th><th>Score</th><th>Override</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div id="ratings">
+      <h2>Ratings</h2>
+      <table id="ratingsTable">
+        <thead><tr><th>Team</th><th>Rating</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
